@@ -1,19 +1,34 @@
-# العربية للعطور — متجر عطور تجريبي
+# Arabia Perfumes (Demo)
 
-نسخة تجريبية (Demo) لمتجر عطور بالعربي، فيها شاشتين:
+A demo perfume store with a customer storefront and an admin dashboard, built with plain HTML, CSS and JavaScript. No framework and no libraries.
 
-- **شاشة الزبون** (`index.html`): كتالوج بفلاتر، صفحة لكل عطر بهرم النوتات والثبات والفوحان، اختبار "اكتشف عطرك"، عجلة العائلات العطرية، طقم العينات، علبة الهدايا بمعاينة ثلاثية الأبعاد، سلة بهدية وشحن مجاني فوق مبلغ معين، كوبونات، والطلب على الواتساب والدفع عند الاستلام، وتتبع الطلب.
-- **لوحة التحكم** (`admin.html`): رئيسية برسوم المبيعات، إدارة الطلبات ومراحلها ورسايل واتساب جاهزة للعميل، العملا، محرر المنتجات برفع الصور ومعاينة مباشرة، العروض والكوبونات، والإعدادات.
+The interface is in Arabic (right to left), because it is a demo for an Arabic-speaking market.
 
-## التجربة
+## What is inside
 
-- الرقم السري للوحة التحكم في النسخة التجريبية: `1234`.
-- افتح المتجر في تاب ولوحة التحكم في تاب تاني على نفس المتصفح: أي طلب جديد بيظهر في لوحة التحكم على طول، وأي تعديل في الأسعار أو المنتجات بيظهر في المتجر.
+**Storefront** (`index.html`)
+- Product catalog with filters, and a page for each perfume with its notes pyramid, longevity and sillage.
+- A "find your perfume" quiz and a fragrance-family wheel.
+- Sample sets, and a gift box with a 3D preview.
+- Cart with a gift option, free shipping above a set amount, and coupons.
+- Ordering through WhatsApp, payment on delivery, and order tracking.
 
-## ملاحظات
+**Admin dashboard** (`admin.html`)
+- Home screen with sales charts.
+- Order management with stages and ready-made WhatsApp messages for the customer.
+- Customers, a product editor with image upload and live preview, offers and coupons, and settings.
 
-- البيانات محفوظة في متصفح الجهاز نفسه (localStorage) — النسخة الحقيقية محتاجة قاعدة بيانات عشان الطلبات توصل من موبايلات الزباين.
-- الرقم السري للتجربة بس، ومش حماية حقيقية.
-- كل المنتجات والأسماء والتقييمات بيانات تجريبية.
+## Try it
 
-HTML + CSS + JavaScript من غير أي مكتبات.
+- Admin demo password: `1234`. It is for the demo only and is not real protection.
+- Open the store in one tab and the dashboard in another tab of the same browser. A new order shows up in the dashboard right away, and price or product changes show up in the store.
+
+## Notes
+
+- Data is stored in the browser (localStorage). A real version needs a database so orders from customers' phones reach the shop.
+- All products, names and reviews are sample data.
+- A smaller, single-page version is in [perfume-store-demo](https://github.com/tettawy/perfume-store-demo).
+
+## Tech
+
+`HTML` · `CSS` · `JavaScript` (no dependencies)
